@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the rich and diverse flavors of Pakistani cuisine, from Indo-Pak Biryani to Kashmiri Rogan Josh.">
+    <title>Zaiqa | Authentic Pakistani Recipes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-bowl-food"></i> Zaiqa
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="fade-in">A Journey Through <span class="highlight">Pakistani Flavors</span></h1>
+            <p class="fade-in delay-1">Explore the rich culinary heritage of Pakistan. From the spicy streets of Karachi to the aromatic valleys of Kashmir.</p>
+            <a href="#categories" class="btn primary-btn fade-in delay-2">Explore Recipes</a>
+        </div>
+    </header>
+
+    <section id="categories" class="categories-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Culinary Regions</h2>
+                <div class="divider"></div>
+                <p>Discover authentic recipes categorized by their regional roots.</p>
+            </div>
+
+            <div class="grid-container">
+                <!-- Indo Pak -->
+                <div class="category-card reveal">
+                    <div class="card-img-wrapper">
+                        <img src="images/indo_pak.png" alt="Indo-Pak Dishes" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn outline-btn">View Recipes</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Indo-Pak Dishes</h3>
+                        <p>Rich, aromatic curries and biryanis sharing a beautiful subcontinental history.</p>
+                    </div>
+                </div>
+
+                <!-- Punjabi -->
+                <div class="category-card reveal delay-1">
+                    <div class="card-img-wrapper">
+                        <img src="images/punjabi.png" alt="Punjabi Dishes" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn outline-btn">View Recipes</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Punjabi Dishes</h3>
+                        <p>Hearty, buttery, and robust flavors featuring Saag, Makhan, and Tikkas.</p>
+                    </div>
+                </div>
+
+                <!-- KPK -->
+                <div class="category-card reveal delay-2">
+                    <div class="card-img-wrapper">
+                        <img src="images/kpk.png" alt="KPK Dishes" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn outline-btn">View Recipes</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>KPK Dishes</h3>
+                        <p>Meat-heavy, salt-forward delicacies like Chapli Kebab and Namkeen Gosht.</p>
+                    </div>
+                </div>
+
+                <!-- Sindhi -->
+                <div class="category-card reveal">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sindhi Dishes" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn outline-btn">View Recipes</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Sindhi Dishes</h3>
+                        <p>Spicy and sour profiles featuring the iconic Sindhi Biryani and Sai Bhaji.</p>
+                    </div>
+                </div>
+
+                <!-- Balochi -->
+                <div class="category-card reveal delay-1">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1598514982205-f36b96d1e8d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Balochi Dishes" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn outline-btn">View Recipes</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Balochi Dishes</h3>
+                        <p>Rustic, fire-roasted meats like Sajji and Kaak bread cooked on stones.</p>
+                    </div>
+                </div>
+
+                <!-- Kashmiri -->
+                <div class="category-card reveal delay-2">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Kashmiri Dishes" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn outline-btn">View Recipes</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Kashmiri Dishes</h3>
+                        <p>Mild but highly aromatic dishes featuring fennel, ginger, and saffron.</p>
+                    </div>
+                </div>
+
+                <!-- Healthy -->
+                <div class="category-card reveal">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Healthy Pakistani Dishes" loading="lazy">
+                        <div class="card-overlay">
+                            <button class="btn outline-btn">View Recipes</button>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Healthy & Diet Friendly</h3>
+                        <p>Low-oil, high-protein Pakistani recipes perfect for fitness enthusiasts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2><i class="fa-solid fa-bowl-food"></i> Zaiqa</h2>
+                <p>Preserving the culinary heritage of Pakistan, one recipe at a time.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Zaiqa Recipes. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
